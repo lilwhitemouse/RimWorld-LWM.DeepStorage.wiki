@@ -1,5 +1,5 @@
 # Deep Storage
-**Storage Solution Mod for RimWorld**
+**A Storage Solution Mod for RimWorld**
 
  _A mod by LWM_
 
