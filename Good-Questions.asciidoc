@@ -5,6 +5,8 @@
 ### Being a collection of insightful and germane queries, mostly originating on the Steam platform.
 ### Or, a collection of questions I get asked a lot.
 
+toc::[]
+
 ## Do items in Food Baskets rot / need refrigeration?
 Q:  If I have raw food in a Food Basket, do I need to put it in a refrigerator?
 
