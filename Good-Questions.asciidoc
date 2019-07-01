@@ -7,8 +7,8 @@
 
 toc::[]
 
-## Can animals use Deep Storage
-Q:  Can animals/robots/subverted mechs/whatever use Deep Storage?
+## Can animals/robots use Deep Storage
+Q:  Can animals/robots/subverted mechs/aliens/whatever use Deep Storage?
 
 A:  Yes and No.
 
@@ -17,9 +17,10 @@ ANYONE may haul FROM Deep Storage.
 Only entities with HUMAN-LIKE INTELLIGENCE can haul TO Deep Storage.
 
 However, there is a Mod Setting that allows you to change this:
-* Humanlike intelligence:  humans and any aliens who are mostly human-ish
-* Tool Users:  Mechanoids understand tools?  Some ROBOTS are tool users.
-* Animals:  Woof.  Meow.  Rawr.  Etc.  Also, some ROBOTS are actually animals that don't eat.
+
+. Humanlike intelligence:  humans and any aliens who are mostly human-ish
+. Tool Users:  Mechanoids understand tools?  Some ROBOTS are tool users.
+. Animals:  Woof.  Meow.  Rawr.  Etc.  Also, some ROBOTS are actually animals that don't eat.
 
 ## Do items in Food Baskets rot / need refrigeration?
 Q:  If I have raw food in a Food Basket, do I need to put it in a refrigerator?
