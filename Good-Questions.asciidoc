@@ -29,6 +29,8 @@ A:  Yes.  The Food Baskets are just mini-granaries, they don't perform magic, th
 
 NOTE:  If anyone wants to draw a "Spring House" for me, I will create one that DOES provide refrigeration without power, for Neolithic era games.
 
+Also note: I added a compatibility building with RimFridge, so you can have your ice cream in 3938 flavours and eat it cold, too!
+
 ## Why do some storage units take soooo long compared to others?
 Q:   Why does it take pawns soooo long to add items to certain bins? For example, adding a few bits of fabric to an indoor pallet takes an extreme amount of time compared to tossing a stack of steel into a skip.
 
